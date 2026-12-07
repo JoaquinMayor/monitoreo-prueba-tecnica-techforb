@@ -26,13 +26,17 @@ public class Usuario {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
+   
     @NotEmpty
     private String nombre;
+   
     @NotEmpty
     private String apellido;
+    
     @NotEmpty
     @Column(unique = true)
     private String email;
+    
     @NotEmpty
     @Size(min = 8, message = "La contraseñia necesita tener mas de 8 caracteres")
     private String contrasenia;

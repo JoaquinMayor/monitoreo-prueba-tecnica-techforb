@@ -34,7 +34,7 @@ public class Planta {
 
     }
 
-    public Planta(Long id, @NotEmpty String nombre, String pais, String bandera, Set<Lectura> lecturas) {
+    public Planta(Long id, @NotEmpty String nombre, String pais, String bandera) {
         this.id = id;
         this.nombre = nombre;
         this.pais = pais;
